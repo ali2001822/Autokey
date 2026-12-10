@@ -1,0 +1,128 @@
+[
+ {
+  "child": "LESSONS",
+  "child_column": "course_id",
+  "parent": "COURSES",
+  "parent_column": "course_id",
+  "child_rows": 34,
+  "dangling": 0,
+  "examples": []
+ },
+ {
+  "child": "LESSONS",
+  "child_column": "category_id",
+  "parent": "EDUCATIONAL-CATEGORIES",
+  "parent_column": "category_id",
+  "child_rows": 34,
+  "dangling": 0,
+  "examples": []
+ },
+ {
+  "child": "QUIZZES",
+  "child_column": "course_id",
+  "parent": "COURSES",
+  "parent_column": "course_id",
+  "child_rows": 5,
+  "dangling": 0,
+  "examples": []
+ },
+ {
+  "child": "QUIZ-QUESTIONS",
+  "child_column": "quiz_id",
+  "parent": "QUIZZES",
+  "parent_column": "quiz_id",
+  "child_rows": 33,
+  "dangling": 0,
+  "examples": []
+ },
+ {
+  "child": "QUIZ-QUESTIONS",
+  "child_column": "lesson_id",
+  "parent": "LESSONS",
+  "parent_column": "lesson_id",
+  "child_rows": 33,
+  "dangling": 0,
+  "examples": []
+ },
+ {
+  "child": "QUIZ-QUESTIONS",
+  "child_column": "course_id",
+  "parent": "COURSES",
+  "parent_column": "course_id",
+  "child_rows": 33,
+  "dangling": 0,
+  "examples": []
+ },
+ {
+  "child": "COURSES",
+  "child_column": "category_id",
+  "parent": "EDUCATIONAL-CATEGORIES",
+  "parent_column": "category_id",
+  "child_rows": 9,
+  "dangling": 0,
+  "examples": []
+ },
+ {
+  "child": "FAQ",
+  "child_column": "category_id",
+  "parent": "EDUCATIONAL-CATEGORIES",
+  "parent_column": "category_id",
+  "child_rows": 8,
+  "dangling": 0,
+  "examples": []
+ },
+ {
+  "child": "TRANSPONDER-ALIASES",
+  "child_column": "family_id",
+  "parent": "TRANSPONDER-FAMILIES",
+  "parent_column": "chip_id",
+  "child_rows": 5,
+  "dangling": 0,
+  "examples": []
+ },
+ {
+  "child": "TRANSPONDER-COMPATIBILITY",
+  "child_column": "family_id",
+  "parent": "TRANSPONDER-FAMILIES",
+  "parent_column": "chip_id",
+  "child_rows": 5,
+  "dangling": 0,
+  "examples": []
+ },
+ {
+  "child": "VEHICLE-MODELS",
+  "child_column": "manufacturer_id",
+  "parent": "VEHICLE-MANUFACTURERS",
+  "parent_column": "manufacturer_id",
+  "child_rows": 189,
+  "dangling": 0,
+  "examples": []
+ },
+ {
+  "child": "VEHICLE-SYSTEM-VARIANTS",
+  "child_column": "record_id",
+  "parent": "VEHICLE-MODELS",
+  "parent_column": "record_id",
+  "child_rows": 189,
+  "dangling": 0,
+  "examples": []
+ },
+ {
+  "child": "VEHICLE-OEM-REFERENCES",
+  "child_column": "record_id",
+  "parent": "VEHICLE-MODELS",
+  "parent_column": "record_id",
+  "child_rows": 23,
+  "dangling": 0,
+  "examples": []
+ },
+ {
+  "child": "KD-X4-MENU-TREE",
+  "child_column": "parent_menu_id",
+  "parent": "KD-X4-MENU-TREE",
+  "parent_column": "menu_id",
+  "child_rows": 9,
+  "dangling": 0,
+  "examples": []
+ }
+]

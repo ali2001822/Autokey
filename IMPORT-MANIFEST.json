@@ -1,0 +1,1360 @@
+{
+ "schema_version": "import-candidate-1.1",
+ "generated_at": "2026-12-10T04:24:14",
+ "library_root": "Autokey-Knowledge-Base",
+ "restricted_folder_excluded": true,
+ "entity_count": 37,
+ "total_records": 1160,
+ "media_files": 32,
+ "derived_counts": {
+  "lessons": 34,
+  "quizzes": 5,
+  "questions": 33,
+  "courses": 9,
+  "categories": 9,
+  "faq": 8,
+  "vehicle_models": 189,
+  "vehicle_manufacturers": 41,
+  "transponder_families": 26,
+  "sources": 25,
+  "media_files": 32
+ },
+ "source_reference_check": {
+  "unresolved": 0,
+  "examples": []
+ },
+ "foreign_key_closure": {
+  "relations_checked": 14,
+  "dangling": 0
+ },
+ "entities": [
+  {
+   "entity": "EDUCATIONAL-CATEGORIES",
+   "file": "data/educational-categories.json",
+   "schema_version": "import-candidate-1.1",
+   "record_count": 9,
+   "records_in_library": 9,
+   "primary_key": "category_id",
+   "required_relations": [],
+   "required_fields": [
+    "category_id",
+    "title_ar",
+    "title_en"
+   ],
+   "optional_fields": [
+    "description_ar",
+    "description_en",
+    "difficulty_floor",
+    "sort_order"
+   ],
+   "readiness": "candidate_for_import_as_draft",
+   "notes": "candidate subset only; records not cleared for publication stay in the research library",
+   "sha256": "8f907b5ceb60744e397505f26843645cc7f7fcc7c6a9d98afa90441a7fdd0926"
+  },
+  {
+   "entity": "COURSES",
+   "file": "data/courses.json",
+   "schema_version": "import-candidate-1.1",
+   "record_count": 9,
+   "records_in_library": 9,
+   "primary_key": "course_id",
+   "required_relations": [
+    "EDUCATIONAL-CATEGORIES"
+   ],
+   "required_fields": [
+    "course_id",
+    "category_id",
+    "title_ar",
+    "title_en"
+   ],
+   "optional_fields": [
+    "level",
+    "lesson_count",
+    "prerequisites",
+    "sort_order"
+   ],
+   "readiness": "candidate_for_import_as_draft",
+   "notes": "candidate subset only; records not cleared for publication stay in the research library",
+   "sha256": "a5ce197402da1373950be8b35355fae28602366ece02dc5a618bee06ad04cb9c"
+  },
+  {
+   "entity": "LESSONS",
+   "file": "data/lessons.json",
+   "schema_version": "import-candidate-1.1",
+   "record_count": 34,
+   "records_in_library": 60,
+   "primary_key": "lesson_id",
+   "required_relations": [
+    "COURSES",
+    "EDUCATIONAL-CATEGORIES"
+   ],
+   "required_fields": [
+    "lesson_id",
+    "course_id",
+    "title_ar",
+    "title_en",
+    "body_markdown_ar",
+    "body_markdown_en"
+   ],
+   "optional_fields": [
+    "category_id",
+    "summary_ar",
+    "summary_en",
+    "difficulty_level",
+    "prerequisites",
+    "learning_objectives_ar",
+    "learning_objectives_en",
+    "estimated_minutes",
+    "safety_notes",
+    "related_glossary_ids",
+    "source_references",
+    "evidence_status",
+    "translation_status",
+    "review_status",
+    "sort_order"
+   ],
+   "readiness": "candidate_for_import_as_draft",
+   "notes": "candidate subset only; records not cleared for publication stay in the research library",
+   "sha256": "3f70316fa7e4f1634ac064ce56ece82d6c217222388d6b5604a3e8eb007d49f7"
+  },
+  {
+   "entity": "QUIZZES",
+   "file": "data/quizzes.json",
+   "schema_version": "import-candidate-1.1",
+   "record_count": 5,
+   "records_in_library": 9,
+   "primary_key": "quiz_id",
+   "required_relations": [
+    "COURSES"
+   ],
+   "required_fields": [
+    "quiz_id",
+    "course_id",
+    "title_ar",
+    "title_en"
+   ],
+   "optional_fields": [
+    "question_count",
+    "passing_score",
+    "sort_order"
+   ],
+   "readiness": "candidate_for_import_as_draft",
+   "notes": "candidate subset only; records not cleared for publication stay in the research library",
+   "sha256": "2a3b563791be554d8096bf9de5286e4ed1fd6e4a02b39937bafd313f70f7f367"
+  },
+  {
+   "entity": "QUIZ-QUESTIONS",
+   "file": "data/quiz-questions.json",
+   "schema_version": "import-candidate-1.1",
+   "record_count": 33,
+   "records_in_library": 46,
+   "primary_key": "question_id",
+   "required_relations": [
+    "QUIZZES",
+    "LESSONS"
+   ],
+   "required_fields": [
+    "question_id",
+    "quiz_id",
+    "lesson_id",
+    "question_ar",
+    "correct_answer"
+   ],
+   "optional_fields": [
+    "course_id",
+    "type",
+    "difficulty_level",
+    "question_en",
+    "options_ar",
+    "options_en",
+    "explanation_ar",
+    "explanation_en",
+    "source_references",
+    "safety_related",
+    "review_status"
+   ],
+   "readiness": "candidate_for_import_as_draft",
+   "notes": "candidate subset only; records not cleared for publication stay in the research library",
+   "sha256": "82f91e9f9a1e71af425de943ef4ac5f4e6aca5f2430068f9dad8e7d6dc5e4ba1"
+  },
+  {
+   "entity": "FAQ",
+   "file": "data/faq.json",
+   "schema_version": "import-candidate-1.1",
+   "record_count": 8,
+   "records_in_library": 8,
+   "primary_key": "faq_id",
+   "required_relations": [
+    "EDUCATIONAL-CATEGORIES"
+   ],
+   "required_fields": [
+    "faq_id",
+    "question_ar",
+    "question_en"
+   ],
+   "optional_fields": [
+    "answer_ar",
+    "answer_en",
+    "category_id",
+    "related_glossary_ids",
+    "review_status"
+   ],
+   "readiness": "candidate_for_import_as_draft",
+   "notes": "candidate subset only; records not cleared for publication stay in the research library",
+   "sha256": "2ec4c0a17bad0dc0643e2ca31a7c6b5074233df8db967974b9c90e54a21fdb72"
+  },
+  {
+   "entity": "TECHNICAL-GLOSSARY",
+   "file": "data/technical-glossary.json",
+   "schema_version": "import-candidate-1.1",
+   "record_count": 30,
+   "records_in_library": 30,
+   "primary_key": "glossary_id",
+   "required_relations": [],
+   "required_fields": [
+    "glossary_id",
+    "term_ar",
+    "term_en"
+   ],
+   "optional_fields": [
+    "definition_en",
+    "definition_ar",
+    "difficulty_level",
+    "source_references",
+    "evidence_status",
+    "review_status"
+   ],
+   "readiness": "candidate_for_import_as_draft",
+   "notes": "candidate subset only; records not cleared for publication stay in the research library",
+   "sha256": "adab7004a3a26ea8bca9f368baeae2f4b9f3451b3fe291957dafbadf6193645c"
+  },
+  {
+   "entity": "TRANSPONDER-GLOSSARY",
+   "file": "data/transponder-glossary.json",
+   "schema_version": "import-candidate-1.1",
+   "record_count": 21,
+   "records_in_library": 25,
+   "primary_key": "term_id",
+   "required_relations": [],
+   "required_fields": [
+    "term_id",
+    "term_ar",
+    "term_en"
+   ],
+   "optional_fields": [
+    "definition_en",
+    "definition_ar",
+    "source_ref",
+    "claim_nature",
+    "corroboration",
+    "claim_scope",
+    "evidence_status",
+    "evidence_type",
+    "record_note"
+   ],
+   "readiness": "candidate_for_import_as_draft",
+   "notes": "candidate subset only; records not cleared for publication stay in the research library",
+   "sha256": "7701c1ddb65e51efa57ef950177e7c10d7eba059366d8ccbd61c5a91314e0fad"
+  },
+  {
+   "entity": "RF-MODULATIONS",
+   "file": "data/rf-modulations.json",
+   "schema_version": "import-candidate-1.1",
+   "record_count": 8,
+   "records_in_library": 8,
+   "primary_key": "mod_id",
+   "required_relations": [],
+   "required_fields": [
+    "mod_id",
+    "code",
+    "name"
+   ],
+   "optional_fields": [
+    "definition_en",
+    "definition_ar",
+    "modulation_family",
+    "parent_modulation",
+    "used_in_remote",
+    "source_refs"
+   ],
+   "readiness": "candidate_for_import_as_draft",
+   "notes": "candidate subset only; records not cleared for publication stay in the research library",
+   "sha256": "567a1bd767b3db7bd6924d9ba5180e20a3094fb5ff25c7574a60ad15f84efea9"
+  },
+  {
+   "entity": "RF-DATA-RATES",
+   "file": "data/rf-data-rates.json",
+   "schema_version": "import-candidate-1.1",
+   "record_count": 1,
+   "records_in_library": 2,
+   "primary_key": "rate_id",
+   "required_relations": [],
+   "required_fields": [
+    "rate_id",
+    "code",
+    "value"
+   ],
+   "optional_fields": [
+    "what_it_is_en",
+    "what_it_is_ar",
+    "applies_to",
+    "evidence_status",
+    "source_refs"
+   ],
+   "readiness": "candidate_for_import_as_draft",
+   "notes": "candidate subset only; records not cleared for publication stay in the research library",
+   "sha256": "075cb7d1831e1017ed5308d7d2134f1501da9e82a5f00b0516213d9de0e52955"
+  },
+  {
+   "entity": "REMOTE-TYPES",
+   "file": "data/remote-types.json",
+   "schema_version": "import-candidate-1.1",
+   "record_count": 3,
+   "records_in_library": 7,
+   "primary_key": "type_id",
+   "required_relations": [],
+   "required_fields": [
+    "type_id",
+    "type_name_ar",
+    "type_name_en"
+   ],
+   "optional_fields": [
+    "definition_en",
+    "definition_ar",
+    "has_transponder",
+    "has_battery",
+    "has_buttons",
+    "typical_use",
+    "distinguishing_features",
+    "evidence_status",
+    "source_refs"
+   ],
+   "readiness": "candidate_for_import_as_draft",
+   "notes": "candidate subset only; records not cleared for publication stay in the research library",
+   "sha256": "e4accf587e84b10977e268039cfd85ac854ccd1f00c3ca81f8c94b2eb7891955"
+  },
+  {
+   "entity": "REMOTE-BATTERY-TYPES",
+   "file": "data/remote-battery-types.json",
+   "schema_version": "import-candidate-1.1",
+   "record_count": 12,
+   "records_in_library": 12,
+   "primary_key": "battery_id",
+   "required_relations": [],
+   "required_fields": [
+    "battery_id",
+    "type"
+   ],
+   "optional_fields": [
+    "nominal_voltage_v",
+    "capacity_mah",
+    "diameter_mm",
+    "height_mm",
+    "common_use_en",
+    "common_use_ar",
+    "source_refs"
+   ],
+   "readiness": "candidate_for_import_as_draft",
+   "notes": "candidate subset only; records not cleared for publication stay in the research library",
+   "sha256": "1c05e1d871449bb730b2a3030ca8669299dd6b2a9338df8a9f8c30e9f4d823b1"
+  },
+  {
+   "entity": "REMOTE-FREQUENCIES",
+   "file": "data/remote-frequencies.json",
+   "schema_version": "import-candidate-1.1",
+   "record_count": 4,
+   "records_in_library": 7,
+   "primary_key": "freq_id",
+   "required_relations": [],
+   "required_fields": [
+    "freq_id",
+    "value"
+   ],
+   "optional_fields": [
+    "link",
+    "meaning_en",
+    "meaning_ar",
+    "region",
+    "range_note",
+    "modulation_note",
+    "evidence_status",
+    "source_refs"
+   ],
+   "readiness": "candidate_for_import_as_draft",
+   "notes": "candidate subset only; records not cleared for publication stay in the research library",
+   "sha256": "15bbe2ae82f9cebf270bb93c356fde0efb68507a33f6bde53a6d27b6ea1f7eec"
+  },
+  {
+   "entity": "REMOTE-MANUFACTURERS",
+   "file": "data/remote-manufacturers.json",
+   "schema_version": "import-candidate-1.1",
+   "record_count": 2,
+   "records_in_library": 2,
+   "primary_key": "manufacturer_id",
+   "required_relations": [],
+   "required_fields": [
+    "manufacturer_id",
+    "manufacturer"
+   ],
+   "optional_fields": [
+    "brand",
+    "product_lines",
+    "official_site",
+    "evidence_class",
+    "verification_note",
+    "source_refs"
+   ],
+   "readiness": "candidate_for_import_as_draft",
+   "notes": "candidate subset only; records not cleared for publication stay in the research library",
+   "sha256": "1d8adcaa4f37ae2d729aa34c808ba57b4f8b0f7b5a1e7d32e727d56e83a1e795"
+  },
+  {
+   "entity": "REMOTE-GLOSSARY",
+   "file": "data/remote-glossary.json",
+   "schema_version": "import-candidate-1.1",
+   "record_count": 22,
+   "records_in_library": 22,
+   "primary_key": "term_id",
+   "required_relations": [],
+   "required_fields": [
+    "term_id",
+    "term_ar",
+    "term_en"
+   ],
+   "optional_fields": [
+    "abbreviation",
+    "definition_en",
+    "definition_ar",
+    "source_refs"
+   ],
+   "readiness": "candidate_for_import_as_draft",
+   "notes": "candidate subset only; records not cleared for publication stay in the research library",
+   "sha256": "8b0a65ae9e0d97f1f926a478ba2fbf8563720215aeca4143ca9ee2da60b84301"
+  },
+  {
+   "entity": "COMMUNICATION-TECHNOLOGIES",
+   "file": "data/communication-technologies.json",
+   "schema_version": "import-candidate-1.1",
+   "record_count": 5,
+   "records_in_library": 8,
+   "primary_key": "tech_id",
+   "required_relations": [],
+   "required_fields": [
+    "tech_id",
+    "name_ar",
+    "name_en"
+   ],
+   "optional_fields": [
+    "how_it_works_en",
+    "how_it_works_ar",
+    "evidence_status",
+    "source_refs"
+   ],
+   "readiness": "candidate_for_import_as_draft",
+   "notes": "candidate subset only; records not cleared for publication stay in the research library",
+   "sha256": "7ddaee434d2b8eee8083bef46bebbeab3d781ca79479003eddea5adbeb425b7d"
+  },
+  {
+   "entity": "KEYDIY-REMOTE-FAMILIES",
+   "file": "data/keydiy-remote-families.json",
+   "schema_version": "import-candidate-1.1",
+   "record_count": 6,
+   "records_in_library": 6,
+   "primary_key": "family_id",
+   "required_relations": [],
+   "required_fields": [
+    "family_id",
+    "family_name"
+   ],
+   "optional_fields": [
+    "family_code",
+    "description_en",
+    "description_ar",
+    "has_transponder",
+    "frequency_stated",
+    "typical_use",
+    "notes",
+    "source_refs"
+   ],
+   "readiness": "candidate_for_import_as_draft",
+   "notes": "candidate subset only; records not cleared for publication stay in the research library",
+   "sha256": "b58f5f751709248ed7641df765be26b9621c0be21b1aa3ea53ea354215cf773d"
+  },
+  {
+   "entity": "REMOTE-DIAGNOSTICS",
+   "file": "data/remote-diagnostics.json",
+   "schema_version": "import-candidate-1.1",
+   "record_count": 5,
+   "records_in_library": 7,
+   "primary_key": "diag_id",
+   "required_relations": [],
+   "required_fields": [
+    "diag_id",
+    "symptom_ar",
+    "symptom_en"
+   ],
+   "optional_fields": [
+    "safe_check_path_en",
+    "safe_check_path_ar",
+    "caution",
+    "evidence_status",
+    "source_refs"
+   ],
+   "readiness": "candidate_for_import_as_draft",
+   "notes": "candidate subset only; records not cleared for publication stay in the research library",
+   "sha256": "f840760d22f7ea2390ecbf189cc937d0a130d68273395e44a3517238c4b19cd1"
+  },
+  {
+   "entity": "TRANSPONDER-FAMILIES",
+   "file": "data/transponder-families.json",
+   "schema_version": "import-candidate-1.1",
+   "record_count": 26,
+   "records_in_library": 28,
+   "primary_key": "family_id",
+   "required_relations": [],
+   "required_fields": [
+    "family_id",
+    "chip_id"
+   ],
+   "optional_fields": [
+    "hyde_name",
+    "hyde_evidence",
+    "s011_name",
+    "s011_product_codes",
+    "manufacturer",
+    "manufacturer_source",
+    "chip_class",
+    "in_s001",
+    "in_s011",
+    "brands_in_s001",
+    "corroboration",
+    "conflict_id",
+    "conflict_class",
+    "conflict_note",
+    "position_s001",
+    "position_s011",
+    "source_ref",
+    "evidence_status",
+    "evidence_type",
+    "record_note"
+   ],
+   "readiness": "candidate_for_import_as_draft",
+   "notes": "candidate subset only; records not cleared for publication stay in the research library",
+   "sha256": "215a14f3c282892b64b5e2000a6c426b84e6f113872844dec815df8658b3e3bb"
+  },
+  {
+   "entity": "TRANSPONDER-ALIASES",
+   "file": "data/transponder-aliases.json",
+   "schema_version": "import-candidate-1.1",
+   "record_count": 5,
+   "records_in_library": 24,
+   "primary_key": "alias_id",
+   "required_relations": [
+    "TRANSPONDER-FAMILIES"
+   ],
+   "required_fields": [
+    "alias_id",
+    "family_id",
+    "alias_text"
+   ],
+   "optional_fields": [
+    "chip_id",
+    "alias_kind",
+    "stated_in",
+    "source_ref",
+    "evidence_status",
+    "evidence_type",
+    "record_note"
+   ],
+   "readiness": "candidate_for_import_as_draft",
+   "notes": "candidate subset only; records not cleared for publication stay in the research library",
+   "sha256": "86028c5e7ba371e87118af8280294832c1673d81c0b9111f043d8d27b24dd5bf"
+  },
+  {
+   "entity": "TRANSPONDER-COMPATIBILITY",
+   "file": "data/transponder-compatibility.json",
+   "schema_version": "import-candidate-1.1",
+   "record_count": 5,
+   "records_in_library": 5,
+   "primary_key": "compat_id",
+   "required_relations": [
+    "TRANSPONDER-FAMILIES"
+   ],
+   "required_fields": [
+    "compat_id",
+    "family_id"
+   ],
+   "optional_fields": [
+    "device_line",
+    "app_asset",
+    "app_family_token",
+    "named_types",
+    "named_types_sample",
+    "basis",
+    "claim_scope",
+    "compatibility_status",
+    "source_ref",
+    "evidence_status",
+    "evidence_type",
+    "record_note"
+   ],
+   "readiness": "candidate_for_import_as_draft",
+   "notes": "candidate subset only; records not cleared for publication stay in the research library",
+   "sha256": "3ced36c5f65d08418de2de0a0bfb70333fc57ae8889dd3e02d747d53036bfa10"
+  },
+  {
+   "entity": "VEHICLE-MANUFACTURERS",
+   "file": "data/vehicle-manufacturers.json",
+   "schema_version": "import-candidate-1.1",
+   "record_count": 41,
+   "records_in_library": 41,
+   "primary_key": "manufacturer_id",
+   "required_relations": [],
+   "required_fields": [
+    "manufacturer_id",
+    "brand"
+   ],
+   "optional_fields": [
+    "pages_in_source",
+    "model_records",
+    "distinct_models",
+    "brand_verification_method",
+    "first_page",
+    "last_page",
+    "source_ref",
+    "evidence_status",
+    "evidence_type",
+    "record_note"
+   ],
+   "readiness": "candidate_for_import_as_draft",
+   "notes": "candidate subset only; records not cleared for publication stay in the research library",
+   "sha256": "10cb0734d34d656eb60469ba35b1d4c12498a2b39c168890a9758bd2d7198bbd"
+  },
+  {
+   "entity": "VEHICLE-MODELS",
+   "file": "data/vehicle-models.json",
+   "schema_version": "import-candidate-1.1",
+   "record_count": 189,
+   "records_in_library": 214,
+   "primary_key": "record_id",
+   "required_relations": [
+    "VEHICLE-MANUFACTURERS"
+   ],
+   "required_fields": [
+    "record_id",
+    "brand",
+    "model"
+   ],
+   "optional_fields": [
+    "source_page",
+    "brand_verification",
+    "year_range",
+    "year_ocr_suspect",
+    "model_as_printed",
+    "model_parse_method",
+    "chip_id",
+    "system_variant",
+    "source_ref",
+    "evidence_status",
+    "evidence_type",
+    "record_type",
+    "year_range_before_correction",
+    "year_correction_basis",
+    "model_before_correction",
+    "model_correction_basis",
+    "exclusion_reason",
+    "year_start",
+    "year_end",
+    "project_scope_status"
+   ],
+   "readiness": "candidate_for_import_as_draft",
+   "notes": "candidate subset only; records not cleared for publication stay in the research library",
+   "sha256": "055fd99bc24b765fed429a0ad4bd1bb1e29bfc119df4ba3e6947176e2e42593f"
+  },
+  {
+   "entity": "VEHICLE-GENERATIONS",
+   "file": "data/vehicle-generations.json",
+   "schema_version": "import-candidate-1.1",
+   "record_count": 193,
+   "records_in_library": 209,
+   "primary_key": "generation_id",
+   "required_relations": [
+    "VEHICLE-MODELS"
+   ],
+   "required_fields": [
+    "generation_id",
+    "brand",
+    "model"
+   ],
+   "optional_fields": [
+    "year_range",
+    "year_start",
+    "year_end",
+    "source_pages",
+    "source_ref",
+    "generation_definition",
+    "generation_note",
+    "evidence_status",
+    "evidence_type",
+    "project_scope_status",
+    "year_range_before_correction",
+    "year_correction_basis",
+    "model_before_correction"
+   ],
+   "readiness": "candidate_for_import_as_draft",
+   "notes": "candidate subset only; records not cleared for publication stay in the research library",
+   "sha256": "4a19730071ddc191c6bd8f450309ab39be1f3587b67f4fa31ac5ef83f7f4238f"
+  },
+  {
+   "entity": "VEHICLE-SYSTEM-VARIANTS",
+   "file": "data/vehicle-system-variants.json",
+   "schema_version": "import-candidate-1.1",
+   "record_count": 189,
+   "records_in_library": 210,
+   "primary_key": "variant_id",
+   "required_relations": [
+    "VEHICLE-MODELS"
+   ],
+   "required_fields": [
+    "variant_id",
+    "record_id",
+    "system_variant"
+   ],
+   "optional_fields": [
+    "brand",
+    "model",
+    "year_range",
+    "source_page",
+    "source_ref",
+    "variant_basis",
+    "evidence_status",
+    "evidence_type",
+    "record_note"
+   ],
+   "readiness": "candidate_for_import_as_draft",
+   "notes": "candidate subset only; records not cleared for publication stay in the research library",
+   "sha256": "97ea02d3f791cfa44b9f3bba9abd670fc07e82cec2ccee3d36049c99ad97e96c"
+  },
+  {
+   "entity": "VEHICLE-OEM-REFERENCES",
+   "file": "data/vehicle-oem-references.json",
+   "schema_version": "import-candidate-1.1",
+   "record_count": 23,
+   "records_in_library": 24,
+   "primary_key": "oem_ref_id",
+   "required_relations": [
+    "VEHICLE-MODELS"
+   ],
+   "required_fields": [
+    "oem_ref_id",
+    "record_id",
+    "part_number_printed"
+   ],
+   "optional_fields": [
+    "brand",
+    "model",
+    "year_range",
+    "source_page",
+    "part_label",
+    "source_ref",
+    "evidence_status",
+    "evidence_type",
+    "record_note"
+   ],
+   "readiness": "candidate_for_import_as_draft",
+   "notes": "candidate subset only; records not cleared for publication stay in the research library",
+   "sha256": "d4af41805bb8662a57fa9217ecf390a960588de670dd3252ba2e0fdb5ca2399a"
+  },
+  {
+   "entity": "KD-X4-HARDWARE",
+   "file": "data/kd-x4-hardware.json",
+   "schema_version": "import-candidate-1.1",
+   "record_count": 14,
+   "records_in_library": 14,
+   "primary_key": "spec_id",
+   "required_relations": [],
+   "required_fields": [
+    "spec_id",
+    "item",
+    "value_ar",
+    "value_en"
+   ],
+   "optional_fields": [
+    "note_en",
+    "note_ar",
+    "source_refs"
+   ],
+   "readiness": "candidate_for_import_as_draft",
+   "notes": "candidate subset only; records not cleared for publication stay in the research library",
+   "sha256": "9b762daa05b610b4ed1f481799cd70b2a4f74a1f76dd40c67051d6decdcdefcb"
+  },
+  {
+   "entity": "KD-X4-INTERFACES",
+   "file": "data/kd-x4-interfaces.json",
+   "schema_version": "import-candidate-1.1",
+   "record_count": 15,
+   "records_in_library": 15,
+   "primary_key": "interface_id",
+   "required_relations": [],
+   "required_fields": [
+    "interface_id",
+    "name",
+    "function_ar",
+    "function_en"
+   ],
+   "optional_fields": [
+    "device_model",
+    "evidence_status",
+    "source_refs"
+   ],
+   "readiness": "candidate_for_import_as_draft",
+   "notes": "candidate subset only; records not cleared for publication stay in the research library",
+   "sha256": "7cdb716d27a30a28bfe77c7a480112d3e3dfc0d83460d50da1f85d5f2e64b1b0"
+  },
+  {
+   "entity": "KD-X4-ACCESSORIES",
+   "file": "data/kd-x4-accessories.json",
+   "schema_version": "import-candidate-1.1",
+   "record_count": 9,
+   "records_in_library": 9,
+   "primary_key": "accessory_id",
+   "required_relations": [],
+   "required_fields": [
+    "accessory_id",
+    "name_ar",
+    "name_en"
+   ],
+   "optional_fields": [
+    "quantity_in_box",
+    "supplier_code",
+    "included_in_box",
+    "supports_device",
+    "function_en",
+    "evidence_status",
+    "verification_status",
+    "source_refs"
+   ],
+   "readiness": "candidate_for_import_as_draft",
+   "notes": "candidate subset only; records not cleared for publication stay in the research library",
+   "sha256": "40ca72ceae62976fc203d0b528141e247564d6065f87fa920c3f9bac825f9de2"
+  },
+  {
+   "entity": "KD-X4-SOFTWARE-ECOSYSTEM",
+   "file": "data/kd-x4-software-ecosystem.json",
+   "schema_version": "import-candidate-1.1",
+   "record_count": 3,
+   "records_in_library": 4,
+   "primary_key": "sw_id",
+   "required_relations": [],
+   "required_fields": [
+    "sw_id",
+    "name",
+    "kind"
+   ],
+   "optional_fields": [
+    "platform",
+    "connection",
+    "internet_required",
+    "documented_en",
+    "documented_ar",
+    "notes_en",
+    "notes_ar",
+    "source_refs",
+    "evidence_status"
+   ],
+   "readiness": "candidate_for_import_as_draft",
+   "notes": "candidate subset only; records not cleared for publication stay in the research library",
+   "sha256": "4fac2859ae5dbcfe81cdf9b06945a8508ab7a9bec4fa597f84797e7816165515"
+  },
+  {
+   "entity": "KD-X4-MENU-TREE",
+   "file": "data/kd-x4-menu-tree.json",
+   "schema_version": "import-candidate-1.1",
+   "record_count": 9,
+   "records_in_library": 10,
+   "primary_key": "menu_id",
+   "required_relations": [
+    "KD-X4-MENU-TREE"
+   ],
+   "required_fields": [
+    "menu_id",
+    "title_ar",
+    "title_en"
+   ],
+   "optional_fields": [
+    "parent_menu_id",
+    "description_en",
+    "description_ar",
+    "device_model",
+    "software_version",
+    "prerequisites",
+    "internet_required",
+    "accessory_required",
+    "source_refs",
+    "evidence_status",
+    "verification_status"
+   ],
+   "readiness": "candidate_for_import_as_draft",
+   "notes": "candidate subset only; records not cleared for publication stay in the research library",
+   "sha256": "a490664afa10627c31ac5353bf4b5ca0200095f99b55da4c05fab0fb0d800cb3"
+  },
+  {
+   "entity": "KD-X4-DOCUMENTED-FUNCTIONS",
+   "file": "data/kd-x4-documented-functions.json",
+   "schema_version": "import-candidate-1.1",
+   "record_count": 14,
+   "records_in_library": 14,
+   "primary_key": "function_id",
+   "required_relations": [],
+   "required_fields": [
+    "function_id",
+    "function_name_ar",
+    "function_name_en"
+   ],
+   "optional_fields": [
+    "category",
+    "description_en",
+    "description_ar",
+    "applicable_device",
+    "software_version",
+    "accessory_requirements",
+    "internet_requirements",
+    "source_refs",
+    "evidence_status",
+    "claim_scope",
+    "practical_verification_status"
+   ],
+   "readiness": "candidate_for_import_as_draft",
+   "notes": "candidate subset only; records not cleared for publication stay in the research library",
+   "sha256": "12da0545898e0a67938e822fc1c9f7e1228f0939ed8cb587974cfb5cdc912878"
+  },
+  {
+   "entity": "KD-X4-VERSION-HISTORY",
+   "file": "data/kd-x4-version-history.json",
+   "schema_version": "import-candidate-1.1",
+   "record_count": 4,
+   "records_in_library": 6,
+   "primary_key": "record_id",
+   "required_relations": [],
+   "required_fields": [
+    "record_id",
+    "product",
+    "version"
+   ],
+   "optional_fields": [
+    "platform",
+    "release_date",
+    "note_en",
+    "note_ar",
+    "source_refs",
+    "evidence_status",
+    "verification_status"
+   ],
+   "readiness": "candidate_for_import_as_draft",
+   "notes": "candidate subset only; records not cleared for publication stay in the research library",
+   "sha256": "adad3d877516168cb435d902610a773fff040f9330d02c56900ef20b2ac22125"
+  },
+  {
+   "entity": "KD-X4-SAFE-DIAGNOSTICS",
+   "file": "data/kd-x4-safe-diagnostics.json",
+   "schema_version": "import-candidate-1.1",
+   "record_count": 7,
+   "records_in_library": 7,
+   "primary_key": "diag_id",
+   "required_relations": [],
+   "required_fields": [
+    "diag_id",
+    "symptom_ar",
+    "safe_check_ar"
+   ],
+   "optional_fields": [
+    "symptom_en",
+    "safe_check_en",
+    "caution",
+    "source_refs",
+    "evidence_status",
+    "verification_status"
+   ],
+   "readiness": "candidate_for_import_as_draft",
+   "notes": "candidate subset only; records not cleared for publication stay in the research library",
+   "sha256": "f7d80d147677662c6c19d86b64f7ce0b0134b82cea5d6fb183ab9d77e30589e6"
+  },
+  {
+   "entity": "KD-X4-PUBLIC-MESSAGE-GUIDE",
+   "file": "data/kd-x4-public-message-guide.json",
+   "schema_version": "import-candidate-1.1",
+   "record_count": 183,
+   "records_in_library": 183,
+   "primary_key": "message_guide_id",
+   "required_relations": [],
+   "required_fields": [
+    "message_guide_id",
+    "original_message",
+    "message_ar",
+    "category"
+   ],
+   "optional_fields": [
+    "original_language",
+    "message_en",
+    "message_type",
+    "explanation_en",
+    "explanation_ar",
+    "documented_cause",
+    "safe_diagnostic_checks_en",
+    "safe_diagnostic_checks_ar",
+    "modules_reporting",
+    "source_refs",
+    "translation_status",
+    "review_status",
+    "publication_eligibility",
+    "error_table_ref"
+   ],
+   "readiness": "candidate_for_import_as_draft",
+   "notes": "candidate subset only; records not cleared for publication stay in the research library",
+   "sha256": "ca39a099ef179acb4ba26c9a923d2ffbbefe24f2d9b0ce5bbc8f47ea6515a2a1"
+  },
+  {
+   "entity": "KD-X4-FAQ",
+   "file": "data/kd-x4-faq.json",
+   "schema_version": "import-candidate-1.1",
+   "record_count": 10,
+   "records_in_library": 10,
+   "primary_key": "faq_id",
+   "required_relations": [],
+   "required_fields": [
+    "faq_id",
+    "question_ar",
+    "answer_ar"
+   ],
+   "optional_fields": [
+    "question_en",
+    "answer_en",
+    "source_refs",
+    "evidence_status",
+    "review_status"
+   ],
+   "readiness": "candidate_for_import_as_draft",
+   "notes": "candidate subset only; records not cleared for publication stay in the research library",
+   "sha256": "53fe0e2733c1aecde0eba1268b19aebfca0370b5eece1b188daf759027fd927d"
+  },
+  {
+   "entity": "KD-X4-SERVICES",
+   "file": "data/kd-x4-services.json",
+   "schema_version": "import-candidate-1.1",
+   "record_count": 4,
+   "records_in_library": 4,
+   "primary_key": "service_id",
+   "required_relations": [],
+   "required_fields": [
+    "service_id",
+    "name_ar",
+    "name_en"
+   ],
+   "optional_fields": [
+    "applies_to",
+    "internet_requirement",
+    "description_en",
+    "description_ar",
+    "source_refs",
+    "evidence_status",
+    "verification_status"
+   ],
+   "readiness": "candidate_for_import_as_draft",
+   "notes": "candidate subset only; records not cleared for publication stay in the research library",
+   "sha256": "49515859bc3d458a12c31cecb113a68fc148d5ba31458633e8dc1dee3f9f12f0"
+  },
+  {
+   "entity": "SOURCES",
+   "file": "data/sources.json",
+   "schema_version": "import-candidate-1.1",
+   "record_count": 25,
+   "records_in_library": 32,
+   "primary_key": "source_id",
+   "required_relations": [],
+   "required_fields": [
+    "source_id",
+    "title",
+    "type",
+    "evidence_class"
+   ],
+   "optional_fields": [
+    "format",
+    "language",
+    "pages_total",
+    "pages_structured",
+    "text_extraction_status",
+    "index_status",
+    "knowledge_extraction_status",
+    "structured_records_produced",
+    "coverage_brands",
+    "time_coverage",
+    "licence_status",
+    "processed_status",
+    "notes",
+    "pages_in_educational_content",
+    "url"
+   ],
+   "readiness": "candidate_for_import_as_draft",
+   "notes": "the register rows the packaged records cite, so the package resolves its own references",
+   "sha256": "c3687685bdac44f833a83e9f7d20282c714f3b47cb6327c4a4fe96ef666f43d4"
+  }
+ ],
+ "media": [
+  {
+   "file": "media/D01-rke-signal-path.svg",
+   "diagram_id": "D01",
+   "linked_lesson": "LES-049",
+   "title_ar": null,
+   "title_en": "Remote keyless entry: signal path",
+   "sha256": "87e53698e13b64bf17414a47d33c124b59224eedbf1a7bcc799c6a100d107e2e"
+  },
+  {
+   "file": "media/D01-rke-signal-path.png",
+   "diagram_id": "D01",
+   "linked_lesson": "LES-049",
+   "title_ar": null,
+   "title_en": "Remote keyless entry: signal path",
+   "sha256": "8b7c82845469e01d82952658bdcdb87738d4775288b9104949228b218131a0aa"
+  },
+  {
+   "file": "media/D02-pke-two-way.svg",
+   "diagram_id": "D02",
+   "linked_lesson": "LES-053",
+   "title_ar": null,
+   "title_en": "Passive keyless entry: the two-way exchange",
+   "sha256": "802b2867d71c2b3a88451cefcfe7183e02cb540dc78226d3b507cd689b5ab110"
+  },
+  {
+   "file": "media/D02-pke-two-way.png",
+   "diagram_id": "D02",
+   "linked_lesson": "LES-053",
+   "title_ar": null,
+   "title_en": "Passive keyless entry: the two-way exchange",
+   "sha256": "e04537e2d45a369f6d156a5c54c30c514d4eeee7501786e32c9fb21d82f24a38"
+  },
+  {
+   "file": "media/D03-frequency-bands.svg",
+   "diagram_id": "D03",
+   "linked_lesson": "LES-050",
+   "title_ar": null,
+   "title_en": "Frequency bands used by keys and remotes",
+   "sha256": "d928c5cb4821a76e05042b2dde62f4147eba1fbce8fba7deb3e4b6b6ba89634e"
+  },
+  {
+   "file": "media/D03-frequency-bands.png",
+   "diagram_id": "D03",
+   "linked_lesson": "LES-050",
+   "title_ar": null,
+   "title_en": "Frequency bands used by keys and remotes",
+   "sha256": "d65ad6e9c53a96bee63f660a6a4fc0d3619c1db2daf54b6f9d32093786f6c0df"
+  },
+  {
+   "file": "media/D04-ask-vs-fsk.svg",
+   "diagram_id": "D04",
+   "linked_lesson": "LES-051",
+   "title_ar": null,
+   "title_en": "ASK and FSK: what changes to carry the bits",
+   "sha256": "14d771791f7f7830b88c815632f45418719eb47aedeb7ac12d2a703348fe624c"
+  },
+  {
+   "file": "media/D04-ask-vs-fsk.png",
+   "diagram_id": "D04",
+   "linked_lesson": "LES-051",
+   "title_ar": null,
+   "title_en": "ASK and FSK: what changes to carry the bits",
+   "sha256": "28c3f0f3462fc57c98419920ea4ca976e549af4cc4e5b551107dbcb7c7a75692"
+  },
+  {
+   "file": "media/D05-coin-cell.svg",
+   "diagram_id": "D05",
+   "linked_lesson": "LES-052",
+   "title_ar": null,
+   "title_en": "Coin cell: what the type number tells you",
+   "sha256": "59c671ea8142a90ce63da8b39552c9fcb7862ea5e8307ca7c763c9bfb89e2b78"
+  },
+  {
+   "file": "media/D05-coin-cell.png",
+   "diagram_id": "D05",
+   "linked_lesson": "LES-052",
+   "title_ar": null,
+   "title_en": "Coin cell: what the type number tells you",
+   "sha256": "97434a4c8252e2ff19a3538fe13d4a7648588d8c2a161a85aeb49c8b72378e24"
+  },
+  {
+   "file": "media/D06-keydiy-families.svg",
+   "diagram_id": "D06",
+   "linked_lesson": "LES-049",
+   "title_ar": null,
+   "title_en": "KEYDIY remote families as documented by distributors",
+   "sha256": "0d16a0f363774f8664370cdd9b04bb1b40dfa8cadd6c30ea8ebf36bd2e5d399c"
+  },
+  {
+   "file": "media/D06-keydiy-families.png",
+   "diagram_id": "D06",
+   "linked_lesson": "LES-049",
+   "title_ar": null,
+   "title_en": "KEYDIY remote families as documented by distributors",
+   "sha256": "3de5a6f3862d86f15681779195d854c16dc26cf1f3f2fdf9879b474b689e01d2"
+  },
+  {
+   "file": "media/D07-diagnostic-order.svg",
+   "diagram_id": "D07",
+   "linked_lesson": "LES-054",
+   "title_ar": null,
+   "title_en": "A safe check order when a remote does not work",
+   "sha256": "3a79fa5434a2c47e5b7c2bd10d044b4e79854d48315e30da59fd93b71813f430"
+  },
+  {
+   "file": "media/D07-diagnostic-order.png",
+   "diagram_id": "D07",
+   "linked_lesson": "LES-054",
+   "title_ar": null,
+   "title_en": "A safe check order when a remote does not work",
+   "sha256": "dba3ced18dd04fbf580963dc0290f7ed8429727ef769edaf3988a6b6919c71b0"
+  },
+  {
+   "file": "media/D08-key-components.svg",
+   "diagram_id": "D08",
+   "linked_lesson": "LES-049",
+   "title_ar": null,
+   "title_en": "What is inside an electronic key",
+   "sha256": "94fc7160e2b90cdb9a0a1a7e6c1d748ad4f4dc859a2c9c63f502ef15df46cafe"
+  },
+  {
+   "file": "media/D08-key-components.png",
+   "diagram_id": "D08",
+   "linked_lesson": "LES-049",
+   "title_ar": null,
+   "title_en": "What is inside an electronic key",
+   "sha256": "f10c4ffc123aba2c2b9188fb62b5e34bba736acc95cda3589c1583690f368f73"
+  },
+  {
+   "file": "media/D09-remote-vs-transponder.svg",
+   "diagram_id": "D09",
+   "linked_lesson": "LES-049",
+   "title_ar": null,
+   "title_en": "Remote and transponder: two different jobs in one body",
+   "sha256": "bbaad2cb3bdb0ca2a37c0d4e9f2f006ad8aacc18d936ac0a1076e455a40c60cb"
+  },
+  {
+   "file": "media/D09-remote-vs-transponder.png",
+   "diagram_id": "D09",
+   "linked_lesson": "LES-049",
+   "title_ar": null,
+   "title_en": "Remote and transponder: two different jobs in one body",
+   "sha256": "d803feeaa2eb843cb5094eaee58af706a98156e1557950a9267e18e42966af36"
+  },
+  {
+   "file": "media/D10-traditional-vs-smart.svg",
+   "diagram_id": "D10",
+   "linked_lesson": "LES-053",
+   "title_ar": null,
+   "title_en": "Traditional key and smart key",
+   "sha256": "6c7c86120fa39e2d3c959aa5cc1f761330bbdce4c4b18f55a7e448317e4331b8"
+  },
+  {
+   "file": "media/D10-traditional-vs-smart.png",
+   "diagram_id": "D10",
+   "linked_lesson": "LES-053",
+   "title_ar": null,
+   "title_en": "Traditional key and smart key",
+   "sha256": "72f76c9158a326aab8561a5f23fbe853709a1cf99bbee36463d815a0ddf58e4f"
+  },
+  {
+   "file": "media/D11-x4-mobile-kd-kdtools.svg",
+   "diagram_id": "D11",
+   "linked_lesson": "LES-057",
+   "title_ar": null,
+   "title_en": "KD-X4, Mobile KD and KD TOOLS: three jobs",
+   "sha256": "a3d0c734697a5ada2f2dbb573f9d20b3349c5635467ab143082d1e6744bc9fff"
+  },
+  {
+   "file": "media/D11-x4-mobile-kd-kdtools.png",
+   "diagram_id": "D11",
+   "linked_lesson": "LES-057",
+   "title_ar": null,
+   "title_en": "KD-X4, Mobile KD and KD TOOLS: three jobs",
+   "sha256": "a82c0063b91a0d53a9b0c767e838b76ee5c40f39dcf70efa52e47d4eb0a37cf2"
+  },
+  {
+   "file": "media/D12-documented-interfaces.svg",
+   "diagram_id": "D12",
+   "linked_lesson": "LES-056",
+   "title_ar": null,
+   "title_en": "Documented ports, buttons and indicators",
+   "sha256": "3c01f319320bac2877713f4acebf0b729e1d29ed67881c2b9931523812234df4"
+  },
+  {
+   "file": "media/D12-documented-interfaces.png",
+   "diagram_id": "D12",
+   "linked_lesson": "LES-056",
+   "title_ar": null,
+   "title_en": "Documented ports, buttons and indicators",
+   "sha256": "47c20a95f8ae679bc4f97df2f611b92cee5584fd26409bdf374221c88f78f916"
+  },
+  {
+   "file": "media/D13-connection-path.svg",
+   "diagram_id": "D13",
+   "linked_lesson": "LES-057",
+   "title_ar": null,
+   "title_en": "The documented connection path",
+   "sha256": "a6b83dd100ce0074476eb1a97a8ca47875a513814bbc18102e2484cdb7aa1b28"
+  },
+  {
+   "file": "media/D13-connection-path.png",
+   "diagram_id": "D13",
+   "linked_lesson": "LES-057",
+   "title_ar": null,
+   "title_en": "The documented connection path",
+   "sha256": "0bc0a5bc6319397ba457d2045afca3f452e8a97921db664cf2e768ccc6878d49"
+  },
+  {
+   "file": "media/D14-function-classes.svg",
+   "diagram_id": "D14",
+   "linked_lesson": "LES-058",
+   "title_ar": null,
+   "title_en": "How the documented functions group",
+   "sha256": "9ac8c91477e63eb31cd82b178ba130fb784da9cd92bd8c7b833271729c4aa29c"
+  },
+  {
+   "file": "media/D14-function-classes.png",
+   "diagram_id": "D14",
+   "linked_lesson": "LES-058",
+   "title_ar": null,
+   "title_en": "How the documented functions group",
+   "sha256": "e98d1b823b0d8f8581c2628f49f51f4892ecdf5da65718cb67cdcf39aa9db2c7"
+  },
+  {
+   "file": "media/D15-safe-diagnostic-order.svg",
+   "diagram_id": "D15",
+   "linked_lesson": "LES-059",
+   "title_ar": null,
+   "title_en": "Safe diagnostic order",
+   "sha256": "8292b363d6dbf00b2b8e876c158661c855b5a1ba3206222f9d7664cc88ba693e"
+  },
+  {
+   "file": "media/D15-safe-diagnostic-order.png",
+   "diagram_id": "D15",
+   "linked_lesson": "LES-059",
+   "title_ar": null,
+   "title_en": "Safe diagnostic order",
+   "sha256": "2810495ac9835e94c93c56600519c126497bb30673c05967a0b15a325d5407a6"
+  },
+  {
+   "file": "media/D16-online-vs-offline.svg",
+   "diagram_id": "D16",
+   "linked_lesson": "LES-057",
+   "title_ar": null,
+   "title_en": "What needs the internet and what does not",
+   "sha256": "bf05bcb4d648d2941bfa8cab32f8ccc7b235fe72b74d2e8cb123ff36c51d33d2"
+  },
+  {
+   "file": "media/D16-online-vs-offline.png",
+   "diagram_id": "D16",
+   "linked_lesson": "LES-057",
+   "title_ar": null,
+   "title_en": "What needs the internet and what does not",
+   "sha256": "4a9e46fe8720ff914bad19226403906164a2bb734f1ee7e14b3a5a18d4aeb1c6"
+  }
+ ]
+}

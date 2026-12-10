@@ -1,0 +1,12 @@
+[
+ "VEHICLE-MODELS: 25 row(s) removed, project_scope_status not in_scope (key_type_page rows and out-of-scope rows stay in the research library)",
+ "QUIZ-QUESTIONS: 13 row(s) removed, parent not in the package",
+ "TRANSPONDER-ALIASES: 1 row(s) removed, family not in the package",
+ "VEHICLE-SYSTEM-VARIANTS: 21 row(s) removed, vehicle model not in the package",
+ "VEHICLE-OEM-REFERENCES: 1 row(s) removed, vehicle model not in the package",
+ "VEHICLE-GENERATIONS: 16 row(s) removed, no packaged model with the same brand and model text",
+ "QUIZZES: QZ-02 removed, 0 packaged questions (kept in the research library)",
+ "QUIZZES: QZ-05 removed, 0 packaged questions (kept in the research library)",
+ "QUIZZES: QZ-06 removed, 0 packaged questions (kept in the research library)",
+ "QUIZZES: QZ-07 removed, 0 packaged questions (kept in the research library)"
+]
