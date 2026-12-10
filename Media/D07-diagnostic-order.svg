@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="880" viewBox="0 0 1200 880">
+<defs><marker id="ah" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0,0 L0,6 L7,3 z" fill="#6B6B6B"/></marker></defs>
+<rect width="1200" height="880" fill="#FFFFFF"/>
+<text x="600.0" y="46" font-family="DejaVu Sans, Arial, sans-serif" font-size="26" font-weight="bold" fill="#1F4E3D" text-anchor="middle">A safe check order when a remote does not work</text>
+<text x="600.0" y="72" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="normal" fill="#6B6B6B" text-anchor="middle">Original diagram. Sources: S023, S024, S026, S019.</text>
+<line x1="60" y1="88" x2="1140" y2="88" stroke="#1F4E3D" stroke-width="2"/>
+<rect x="430" y="110" width="340" height="64" rx="10" fill="#EDF3F0" stroke="#1F4E3D" stroke-width="1.6"/>
+<text x="600.0" y="138.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1A1A1A" text-anchor="middle">Remote does not work</text>
+<text x="600.0" y="158.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#6B6B6B" text-anchor="middle">start here</text>
+<rect x="430" y="214" width="340" height="64" rx="10" fill="#EDF3F0" stroke="#1F4E3D" stroke-width="1.6"/>
+<text x="600.0" y="242.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1A1A1A" text-anchor="middle">Measure the cell under load</text>
+<text x="600.0" y="262.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#6B6B6B" text-anchor="middle">not just open circuit</text>
+<line x1="600" y1="174" x2="600" y2="214" stroke="#6B6B6B" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="60" y="318" width="340" height="64" rx="10" fill="#EDF3F0" stroke="#1F4E3D" stroke-width="1.6"/>
+<text x="230.0" y="346.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1A1A1A" text-anchor="middle">Cell is low</text>
+<text x="230.0" y="366.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#6B6B6B" text-anchor="middle">replace with the same type</text>
+<rect x="430" y="318" width="340" height="64" rx="10" fill="#EDF3F0" stroke="#1F4E3D" stroke-width="1.6"/>
+<text x="600.0" y="346.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1A1A1A" text-anchor="middle">Cell is good</text>
+<text x="600.0" y="366.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#6B6B6B" text-anchor="middle">go to contacts</text>
+<rect x="800" y="318" width="340" height="64" rx="10" fill="#EDF3F0" stroke="#1F4E3D" stroke-width="1.6"/>
+<text x="970.0" y="346.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1A1A1A" text-anchor="middle">Wrong size fitted</text>
+<text x="970.0" y="366.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#6B6B6B" text-anchor="middle">height matters, not only diameter</text>
+<line x1="520" y1="278" x2="300" y2="318" stroke="#6B6B6B" stroke-width="2" marker-end="url(#ah)"/>
+<line x1="600" y1="278" x2="600" y2="318" stroke="#6B6B6B" stroke-width="2" marker-end="url(#ah)"/>
+<line x1="680" y1="278" x2="900" y2="318" stroke="#6B6B6B" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="430" y="422" width="340" height="64" rx="10" fill="#EDF3F0" stroke="#1F4E3D" stroke-width="1.6"/>
+<text x="600.0" y="450.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1A1A1A" text-anchor="middle">Contacts clean and pressed</text>
+<text x="600.0" y="470.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#6B6B6B" text-anchor="middle">no corrosion, no bent tab</text>
+<line x1="600" y1="382" x2="600" y2="422" stroke="#6B6B6B" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="430" y="526" width="340" height="64" rx="10" fill="#EDF3F0" stroke="#1F4E3D" stroke-width="1.6"/>
+<text x="600.0" y="554.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1A1A1A" text-anchor="middle">Second known-good remote tested</text>
+<text x="600.0" y="574.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#6B6B6B" text-anchor="middle">same vehicle, same place</text>
+<line x1="600" y1="486" x2="600" y2="526" stroke="#6B6B6B" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="60" y="630" width="340" height="64" rx="10" fill="#EDF3F0" stroke="#1F4E3D" stroke-width="1.6"/>
+<text x="230.0" y="658.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1A1A1A" text-anchor="middle">Vehicle responds</text>
+<text x="230.0" y="678.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#6B6B6B" text-anchor="middle">fault is in the remote</text>
+<rect x="430" y="630" width="340" height="64" rx="10" fill="#EDF3F0" stroke="#1F4E3D" stroke-width="1.6"/>
+<text x="600.0" y="658.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1A1A1A" text-anchor="middle">Vehicle silent</text>
+<text x="600.0" y="678.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#6B6B6B" text-anchor="middle">fault is on the vehicle side</text>
+<rect x="800" y="630" width="340" height="64" rx="10" fill="#EDF3F0" stroke="#1F4E3D" stroke-width="1.6"/>
+<text x="970.0" y="658.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1A1A1A" text-anchor="middle">Works only elsewhere</text>
+<text x="970.0" y="678.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#6B6B6B" text-anchor="middle">look for local interference</text>
+<line x1="520" y1="590" x2="300" y2="630" stroke="#6B6B6B" stroke-width="2" marker-end="url(#ah)"/>
+<line x1="600" y1="590" x2="600" y2="630" stroke="#6B6B6B" stroke-width="2" marker-end="url(#ah)"/>
+<line x1="680" y1="590" x2="900" y2="630" stroke="#6B6B6B" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="60" y="730" width="1080" height="110" rx="10" fill="#FBF7E8" stroke="#B98A15" stroke-width="1.6"/>
+<text x="80" y="762" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1A1A1A" text-anchor="start">Do not replace the key before the cell and the contacts are ruled out.</text>
+<text x="80" y="788" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1A1A1A" text-anchor="start">A keyless vehicle that reports &quot;key not detected&quot; is following the LF path first, not the buttons.</text>
+<text x="80" y="814" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1A1A1A" text-anchor="start">Repeated failed programming attempts can lock out some systems, so confirm the type before retrying.</text>
+</svg>

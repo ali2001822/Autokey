@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="660" viewBox="0 0 1200 660">
+<defs><marker id="ah" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0,0 L0,6 L7,3 z" fill="#6B6B6B"/></marker></defs>
+<rect width="1200" height="660" fill="#FFFFFF"/>
+<text x="600.0" y="46" font-family="DejaVu Sans, Arial, sans-serif" font-size="26" font-weight="bold" fill="#1F4E3D" text-anchor="middle">KEYDIY remote families as documented by distributors</text>
+<text x="600.0" y="72" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="normal" fill="#6B6B6B" text-anchor="middle">Original diagram. Sources: S016, S017, S018. Distributor documentation, not a manufacturer datasheet.</text>
+<line x1="60" y1="88" x2="1140" y2="88" stroke="#1F4E3D" stroke-width="2"/>
+<rect x="460" y="120" width="280" height="70" rx="10" fill="#EDF3F0" stroke="#1F4E3D" stroke-width="1.6"/>
+<text x="600.0" y="151.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1A1A1A" text-anchor="middle">KEYDIY remotes</text>
+<text x="600.0" y="171.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#6B6B6B" text-anchor="middle">universal and OEM-style</text>
+<line x1="600" y1="190" x2="600" y2="225" stroke="#1F4E3D" stroke-width="2"/>
+<line x1="160" y1="225" x2="1090" y2="225" stroke="#1F4E3D" stroke-width="2"/>
+<line x1="120" y1="225" x2="120" y2="250" stroke="#1F4E3D" stroke-width="2"/>
+<rect x="60" y="250" width="150" height="110" rx="10" fill="#EDF3F0" stroke="#1F4E3D" stroke-width="1.6"/>
+<text x="135.0" y="301.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1A1A1A" text-anchor="middle">B series</text>
+<text x="135.0" y="321.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#6B6B6B" text-anchor="middle">universal remote</text>
+<text x="135" y="380" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" font-weight="normal" fill="#6B6B6B" text-anchor="middle">no transponder</text>
+<line x1="310" y1="225" x2="310" y2="250" stroke="#1F4E3D" stroke-width="2"/>
+<rect x="250" y="250" width="150" height="110" rx="10" fill="#EDF3F0" stroke="#1F4E3D" stroke-width="1.6"/>
+<text x="325.0" y="301.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1A1A1A" text-anchor="middle">NB series</text>
+<text x="325.0" y="321.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#6B6B6B" text-anchor="middle">universal remote</text>
+<text x="325" y="380" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" font-weight="normal" fill="#6B6B6B" text-anchor="middle">with super transponder</text>
+<line x1="500" y1="225" x2="500" y2="250" stroke="#1F4E3D" stroke-width="2"/>
+<rect x="440" y="250" width="150" height="110" rx="10" fill="#EDF3F0" stroke="#1F4E3D" stroke-width="1.6"/>
+<text x="515.0" y="301.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1A1A1A" text-anchor="middle">ZB series</text>
+<text x="515.0" y="321.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#6B6B6B" text-anchor="middle">smart remote</text>
+<text x="515" y="380" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" font-weight="normal" fill="#6B6B6B" text-anchor="middle">keyless / push start</text>
+<line x1="690" y1="225" x2="690" y2="250" stroke="#1F4E3D" stroke-width="2"/>
+<rect x="630" y="250" width="150" height="110" rx="10" fill="#EDF3F0" stroke="#1F4E3D" stroke-width="1.6"/>
+<text x="705.0" y="301.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1A1A1A" text-anchor="middle">FGB series</text>
+<text x="705.0" y="321.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#6B6B6B" text-anchor="middle">board with shell</text>
+<text x="705" y="380" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" font-weight="normal" fill="#6B6B6B" text-anchor="middle">replacement PCB</text>
+<line x1="880" y1="225" x2="880" y2="250" stroke="#1F4E3D" stroke-width="2"/>
+<rect x="820" y="250" width="150" height="110" rx="10" fill="#EDF3F0" stroke="#1F4E3D" stroke-width="1.6"/>
+<text x="895.0" y="301.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1A1A1A" text-anchor="middle">MLB series</text>
+<text x="895.0" y="321.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#6B6B6B" text-anchor="middle">smart key board</text>
+<text x="895" y="380" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" font-weight="normal" fill="#6B6B6B" text-anchor="middle">434 MHz stated</text>
+<line x1="1060" y1="225" x2="1060" y2="250" stroke="#1F4E3D" stroke-width="2"/>
+<rect x="1000" y="250" width="150" height="110" rx="10" fill="#EDF3F0" stroke="#1F4E3D" stroke-width="1.6"/>
+<text x="1075.0" y="301.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1A1A1A" text-anchor="middle">TB / TDB</text>
+<text x="1075.0" y="321.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#6B6B6B" text-anchor="middle">ergonomic line</text>
+<text x="1075" y="380" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" font-weight="normal" fill="#6B6B6B" text-anchor="middle">limited documentation</text>
+<rect x="60" y="430" width="1080" height="90" rx="10" fill="#FBF7E8" stroke="#B98A15" stroke-width="1.6"/>
+<text x="80" y="462" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1A1A1A" text-anchor="start">Stated frequencies: 433 MHz and 868 MHz for the B and NB lines, 434 MHz on MLB and FGB57 product pages.</text>
+<text x="80" y="486" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1A1A1A" text-anchor="start">Button counts come from the published model names (for example NB11-3 is three buttons, NB08-4 is 3+1).</text>
+<text x="80" y="510" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1A1A1A" text-anchor="start">A model code is not a vehicle fitment. Fitment comes from the device database, checked per model.</text>
+<text x="60" y="570" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#6B6B6B" text-anchor="start">74 product records in this batch carry a model code, series, button count and the source page they came from.</text>
+<text x="60" y="594" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#6B6B6B" text-anchor="start">No battery type is published on those pages, so the battery column is left empty rather than guessed.</text>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720">
+<defs><marker id="ah" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0,0 L0,6 L7,3 z" fill="#6B6B6B"/></marker></defs>
+<rect width="1200" height="720" fill="#FFFFFF"/>
+<text x="600.0" y="46" font-family="DejaVu Sans, Arial, sans-serif" font-size="26" font-weight="bold" fill="#1F4E3D" text-anchor="middle">The documented connection path</text>
+<text x="600.0" y="72" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="normal" fill="#6B6B6B" text-anchor="middle">Original diagram. Source: S027. Not a tested procedure.</text>
+<line x1="60" y1="88" x2="1140" y2="88" stroke="#1F4E3D" stroke-width="2"/>
+<rect x="90" y="150" width="290" height="100" rx="10" fill="#EDF3F0" stroke="#1F4E3D" stroke-width="1.6"/>
+<text x="235.0" y="196.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1A1A1A" text-anchor="middle">1. device on</text>
+<text x="235.0" y="217.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#6B6B6B" text-anchor="middle">internal battery charged</text>
+<rect x="330" y="150" width="290" height="100" rx="10" fill="#EDF3F0" stroke="#1F4E3D" stroke-width="1.6"/>
+<text x="475.0" y="196.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1A1A1A" text-anchor="middle">2. link chosen</text>
+<text x="475.0" y="217.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#6B6B6B" text-anchor="middle">Bluetooth to phone, or USB to PC</text>
+<rect x="570" y="150" width="290" height="100" rx="10" fill="#EDF3F0" stroke="#1F4E3D" stroke-width="1.6"/>
+<text x="715.0" y="196.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1A1A1A" text-anchor="middle">3. application open</text>
+<text x="715.0" y="217.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#6B6B6B" text-anchor="middle">Mobile KD or KD TOOLS</text>
+<rect x="810" y="150" width="290" height="100" rx="10" fill="#EDF3F0" stroke="#1F4E3D" stroke-width="1.6"/>
+<text x="955.0" y="196.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1A1A1A" text-anchor="middle">4. device recognised</text>
+<text x="955.0" y="217.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#6B6B6B" text-anchor="middle">the application must show the device</text>
+<line x1="372" y1="200" x2="418" y2="200" stroke="#1F4E3D" stroke-width="2" marker-end="url(#ah)"/>
+<line x1="612" y1="200" x2="658" y2="200" stroke="#1F4E3D" stroke-width="2" marker-end="url(#ah)"/>
+<line x1="852" y1="200" x2="898" y2="200" stroke="#1F4E3D" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="90" y="290" width="1020" height="60" rx="10" fill="#FBF7E8" stroke="#B98A15" stroke-width="1.6"/>
+<text x="110" y="326" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1A1A1A" text-anchor="start">Each step is a place the process can stop. The manual does not document an error for every stop.</text>
+<rect x="90" y="380" width="1020" height="62" rx="8" fill="#EDF3F0" stroke="#6B6B6B" stroke-width="1.6"/>
+<text x="105" y="404" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1A1A1A" text-anchor="start">Where it stops</text>
+<text x="500" y="404" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1A1A1A" text-anchor="start">what to check first</text>
+<text x="880" y="404" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#6B6B6B" text-anchor="start">what not to do</text>
+<rect x="90" y="452" width="1020" height="62" rx="8" fill="#FFFFFF" stroke="#6B6B6B" stroke-width="1.6"/>
+<text x="105" y="476" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1A1A1A" text-anchor="start">device will not switch on</text>
+<text x="500" y="476" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1A1A1A" text-anchor="start">charge with the supplied charger, check the input rating</text>
+<text x="880" y="476" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#6B6B6B" text-anchor="start">do not open the case</text>
+<rect x="90" y="524" width="1020" height="62" rx="8" fill="#FFFFFF" stroke="#6B6B6B" stroke-width="1.6"/>
+<text x="105" y="548" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1A1A1A" text-anchor="start">phone does not see the device</text>
+<text x="500" y="548" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1A1A1A" text-anchor="start">Bluetooth on, application permission, close range</text>
+<text x="880" y="548" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#6B6B6B" text-anchor="start">do not reinstall the application as a first move</text>
+<rect x="90" y="596" width="1020" height="62" rx="8" fill="#FFFFFF" stroke="#6B6B6B" stroke-width="1.6"/>
+<text x="105" y="620" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1A1A1A" text-anchor="start">PC does not see the device</text>
+<text x="500" y="620" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1A1A1A" text-anchor="start">documented USB 2.0 Type B cable, direct port, no hub</text>
+<text x="880" y="620" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#6B6B6B" text-anchor="start">do not change system drivers blindly</text>
+<rect x="90" y="668" width="1020" height="62" rx="8" fill="#FFFFFF" stroke="#6B6B6B" stroke-width="1.6"/>
+<text x="105" y="692" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1A1A1A" text-anchor="start">device seen, operation fails</text>
+<text x="500" y="692" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1A1A1A" text-anchor="start">record the exact message, note the step</text>
+<text x="880" y="692" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#6B6B6B" text-anchor="start">do not repeat a write operation to see if it works</text>
+<text x="110" y="700" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#6B6B6B" text-anchor="start">This project did not perform any of these steps on a real device.</text>
+</svg>

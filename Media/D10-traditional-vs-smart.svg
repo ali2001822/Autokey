@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
+<defs><marker id="ah" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0,0 L0,6 L7,3 z" fill="#6B6B6B"/></marker></defs>
+<rect width="1200" height="700" fill="#FFFFFF"/>
+<text x="600.0" y="46" font-family="DejaVu Sans, Arial, sans-serif" font-size="26" font-weight="bold" fill="#1F4E3D" text-anchor="middle">Traditional key and smart key</text>
+<text x="600.0" y="72" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="normal" fill="#6B6B6B" text-anchor="middle">Original diagram. Sources: S001, S019, S021.</text>
+<line x1="60" y1="88" x2="1140" y2="88" stroke="#1F4E3D" stroke-width="2"/>
+<rect x="120" y="140" width="420" height="90" rx="10" fill="#EDF3F0" stroke="#1F4E3D" stroke-width="1.6"/>
+<text x="330.0" y="181.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1A1A1A" text-anchor="middle">Traditional key</text>
+<text x="330.0" y="201.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#6B6B6B" text-anchor="middle">blade plus transponder</text>
+<rect x="660" y="140" width="420" height="90" rx="10" fill="#EDF3F0" stroke="#1F4E3D" stroke-width="1.6"/>
+<text x="870.0" y="181.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1A1A1A" text-anchor="middle">Smart key</text>
+<text x="870.0" y="201.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#6B6B6B" text-anchor="middle">proximity plus remote plus transponder</text>
+<rect x="120" y="270" width="420" height="62" rx="8" fill="#FFFFFF" stroke="#6B6B6B" stroke-width="1.6"/>
+<rect x="660" y="270" width="420" height="62" rx="8" fill="#FFFFFF" stroke="#6B6B6B" stroke-width="1.6"/>
+<text x="135" y="292" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#6B6B6B" text-anchor="start">Entry</text>
+<text x="135" y="314" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1A1A1A" text-anchor="start">blade turns the lock</text>
+<text x="675" y="314" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1A1A1A" text-anchor="start">key detected near the car, or a button press</text>
+<rect x="120" y="344" width="420" height="62" rx="8" fill="#FFFFFF" stroke="#6B6B6B" stroke-width="1.6"/>
+<rect x="660" y="344" width="420" height="62" rx="8" fill="#FFFFFF" stroke="#6B6B6B" stroke-width="1.6"/>
+<text x="135" y="366" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#6B6B6B" text-anchor="start">Start</text>
+<text x="135" y="388" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1A1A1A" text-anchor="start">blade turns the ignition switch</text>
+<text x="675" y="388" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1A1A1A" text-anchor="start">start button, after the key is validated</text>
+<rect x="120" y="418" width="420" height="62" rx="8" fill="#FFFFFF" stroke="#6B6B6B" stroke-width="1.6"/>
+<rect x="660" y="418" width="420" height="62" rx="8" fill="#FFFFFF" stroke="#6B6B6B" stroke-width="1.6"/>
+<text x="135" y="440" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#6B6B6B" text-anchor="start">Battery</text>
+<text x="135" y="462" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1A1A1A" text-anchor="start">not needed for entry or start</text>
+<text x="675" y="462" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1A1A1A" text-anchor="start">needed for proximity and buttons</text>
+<rect x="120" y="492" width="420" height="62" rx="8" fill="#FFFFFF" stroke="#6B6B6B" stroke-width="1.6"/>
+<rect x="660" y="492" width="420" height="62" rx="8" fill="#FFFFFF" stroke="#6B6B6B" stroke-width="1.6"/>
+<text x="135" y="514" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#6B6B6B" text-anchor="start">If the battery dies</text>
+<text x="135" y="536" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1A1A1A" text-anchor="start">everything still works</text>
+<text x="675" y="536" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1A1A1A" text-anchor="start">emergency start route only, if the vehicle has one</text>
+<rect x="120" y="566" width="420" height="62" rx="8" fill="#FFFFFF" stroke="#6B6B6B" stroke-width="1.6"/>
+<rect x="660" y="566" width="420" height="62" rx="8" fill="#FFFFFF" stroke="#6B6B6B" stroke-width="1.6"/>
+<text x="135" y="588" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#6B6B6B" text-anchor="start">Copying risk</text>
+<text x="135" y="610" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1A1A1A" text-anchor="start">cutting a blade</text>
+<text x="675" y="610" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1A1A1A" text-anchor="start">programming a key; the vehicle must accept it</text>
+<rect x="120" y="650" width="960" height="40" rx="10" fill="#FBF7E8" stroke="#B98A15" stroke-width="1.6"/>
+<text x="140" y="676" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1A1A1A" text-anchor="start">The smart key is not a better traditional key; it is a different way of proving identity to the vehicle.</text>
+</svg>

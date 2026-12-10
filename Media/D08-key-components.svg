@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="780" viewBox="0 0 1200 780">
+<defs><marker id="ah" markerWidth="9" markerHeight="9" refX="7" refY="3" orient="auto"><path d="M0,0 L0,6 L7,3 z" fill="#6B6B6B"/></marker></defs>
+<rect width="1200" height="780" fill="#FFFFFF"/>
+<text x="600.0" y="46" font-family="DejaVu Sans, Arial, sans-serif" font-size="26" font-weight="bold" fill="#1F4E3D" text-anchor="middle">What is inside an electronic key</text>
+<text x="600.0" y="72" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="normal" fill="#6B6B6B" text-anchor="middle">Original diagram, schematic and not to scale. Sources: S001, S004, S016, S023.</text>
+<line x1="60" y1="88" x2="1140" y2="88" stroke="#1F4E3D" stroke-width="2"/>
+<rect x="110" y="200" width="320" height="180" rx="18" fill="#EDF3F0" stroke="#1F4E3D" stroke-width="1.6"/>
+<polygon points="430,255 780,255 780,295 720,295 720,320 680,320 680,295 430,295" fill="#E8EEEA" stroke="#1F4E3D" stroke-width="1.6"/>
+<rect x="135" y="225" width="80" height="52" rx="5" fill="#FFFFFF" stroke="#6B6B6B" stroke-width="1.6"/>
+<text x="143" y="241" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#B98A15" text-anchor="start">1</text>
+<rect x="230" y="225" width="180" height="52" rx="5" fill="#FFFFFF" stroke="#6B6B6B" stroke-width="1.6"/>
+<text x="238" y="241" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#B98A15" text-anchor="start">2</text>
+<rect x="135" y="300" width="110" height="50" rx="5" fill="#FFFFFF" stroke="#6B6B6B" stroke-width="1.6"/>
+<text x="143" y="316" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#B98A15" text-anchor="start">3</text>
+<rect x="260" y="300" width="140" height="50" rx="5" fill="#FFFFFF" stroke="#6B6B6B" stroke-width="1.6"/>
+<text x="268" y="316" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#B98A15" text-anchor="start">4</text>
+<text x="560" y="350" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="bold" fill="#B98A15" text-anchor="start">5  blade</text>
+<text x="110" y="196" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#6B6B6B" text-anchor="start">head, opened</text>
+<circle cx="100" cy="434" r="15" fill="#EDF3F0" stroke="#1F4E3D" stroke-width="1.6"/>
+<text x="100" y="439" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#B98A15" text-anchor="middle">1</text>
+<text x="130" y="440" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1A1A1A" text-anchor="start">battery cell</text>
+<text x="130" y="460" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#6B6B6B" text-anchor="start">powers the electronics; the number is the size</text>
+<circle cx="100" cy="488" r="15" fill="#EDF3F0" stroke="#1F4E3D" stroke-width="1.6"/>
+<text x="100" y="493" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#B98A15" text-anchor="middle">2</text>
+<text x="130" y="494" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1A1A1A" text-anchor="start">circuit board</text>
+<text x="130" y="514" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#6B6B6B" text-anchor="start">microcontroller, oscillator, transmit antenna</text>
+<circle cx="100" cy="542" r="15" fill="#EDF3F0" stroke="#1F4E3D" stroke-width="1.6"/>
+<text x="100" y="547" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#B98A15" text-anchor="middle">3</text>
+<text x="130" y="548" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1A1A1A" text-anchor="start">transponder chip</text>
+<text x="130" y="568" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#6B6B6B" text-anchor="start">answers the immobiliser challenge, needs no battery</text>
+<circle cx="100" cy="596" r="15" fill="#EDF3F0" stroke="#1F4E3D" stroke-width="1.6"/>
+<text x="100" y="601" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#B98A15" text-anchor="middle">4</text>
+<text x="130" y="602" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1A1A1A" text-anchor="start">buttons and contacts</text>
+<text x="130" y="622" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#6B6B6B" text-anchor="start">the press the user makes; a wear point</text>
+<circle cx="100" cy="650" r="15" fill="#EDF3F0" stroke="#1F4E3D" stroke-width="1.6"/>
+<text x="100" y="655" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#B98A15" text-anchor="middle">5</text>
+<text x="130" y="656" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1A1A1A" text-anchor="start">mechanical blade</text>
+<text x="130" y="676" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#6B6B6B" text-anchor="start">turns the lock; must match the lock, not the electronics</text>
+<circle cx="100" cy="704" r="15" fill="#EDF3F0" stroke="#1F4E3D" stroke-width="1.6"/>
+<text x="100" y="709" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="bold" fill="#B98A15" text-anchor="middle">6</text>
+<text x="130" y="710" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="bold" fill="#1A1A1A" text-anchor="start">shell and seal</text>
+<text x="130" y="730" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#6B6B6B" text-anchor="start">holds the parts and keeps moisture out</text>
+</svg>
